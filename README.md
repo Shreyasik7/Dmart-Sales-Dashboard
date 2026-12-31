@@ -2,7 +2,7 @@
 
 An interactive Excel dashboard that analyzes DMart sales data by category, region, city, payment mode and month.
 
-![Dashboard preview](dashboard.png)
+![Dashboard preview](Dmart_Dashboard.xlsx)
 
 ## Project Overview
 
